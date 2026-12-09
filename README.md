@@ -7,8 +7,8 @@ Go check it out!
 
 #### 👷 Check out what I'm currently working on
 
-- [lumentae/dots](https://github.com/lumentae/dots) - my dotfiles (4 days ago)
-- [lumentae/redstonoscope](https://github.com/lumentae/redstonoscope) -  (3 weeks ago)
+- [lumentae/dots](https://github.com/lumentae/dots) - my dotfiles (5 days ago)
+- [lumentae/redstonoscope](https://github.com/lumentae/redstonoscope) -  (4 weeks ago)
 - [PlutoniumLabs/lattice](https://github.com/PlutoniumLabs/lattice) - A mod designed for SMP servers, with a lot of useful features and utilities! (1 month ago)
 - [PlutoniumLabs/Klassenserver](https://github.com/PlutoniumLabs/Klassenserver) - Files for minecraft servers (1 month ago)
 - [lumentae/Welle](https://github.com/lumentae/Welle) - An offline-first native and cross-platform Navidrome music player with low resource consumption (3 months ago)
