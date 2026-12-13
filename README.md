@@ -7,11 +7,11 @@ Go check it out!
 
 #### 👷 Check out what I'm currently working on
 
-- [lumentae/dots](https://github.com/lumentae/dots) - my dotfiles (1 week ago)
+- [lumentae/aoc2026](https://github.com/lumentae/aoc2026) -  (today)
+- [lumentae/dots](https://github.com/lumentae/dots) - my dotfiles (1 day ago)
 - [lumentae/redstonoscope](https://github.com/lumentae/redstonoscope) -  (1 month ago)
 - [PlutoniumLabs/lattice](https://github.com/PlutoniumLabs/lattice) - A mod designed for SMP servers, with a lot of useful features and utilities! (1 month ago)
 - [PlutoniumLabs/Klassenserver](https://github.com/PlutoniumLabs/Klassenserver) - Files for minecraft servers (1 month ago)
-- [lumentae/Welle](https://github.com/lumentae/Welle) - An offline-first native and cross-platform Navidrome music player with low resource consumption (3 months ago)
 
 #### 🔨 My recent Pull Requests
 
